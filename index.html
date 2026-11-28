@@ -1,4 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Sami Abdalla Elbadawi</title>
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--text:#1d2733;--muted:#5d6b7a;--accent:#1f5fa8;--line:#e2e8f0}
+@media (prefers-color-scheme:dark){:root{--bg:#10161d;--card:#18212b;--text:#e8edf2;--muted:#9aa8b6;--accent:#6aa9ec;--line:#26323f}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+header{background:var(--accent);color:#fff;padding:36px 20px;text-align:center}
+header h1{margin:0 0 6px;font-size:1.6rem}
+header p{margin:2px 0;opacity:.95}
+main{max-width:760px;margin:0 auto;padding:16px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+h2{margin:0 0 8px;font-size:1.15rem;color:var(--accent)}
+ul{margin:0;padding-inline-start:20px}
+li{margin:4px 0}
+button{background:#fff;color:var(--accent);border:0;border-radius:8px;padding:8px 16px;font-size:1rem;margin-top:12px;cursor:pointer}
+a{color:var(--accent)}
+footer{text-align:center;color:var(--muted);padding:20px;font-size:.85rem}
+.ar{display:none}
+body.arabic .ar{display:block}
+body.arabic .en{display:none}
+body.arabic li.ar{display:list-item}
+</style>
+</head>
+<body>
 
+<header>
+  <h1 class="en">Dr. Sami Abdalla Elbadawi</h1>
+  <h1 class="ar">د. سامي عبدالله البدوي</h1>
+  <p class="en">Associate Professor of Physics</p>
+  <p class="ar">أستاذ الفيزياء المشارك</p>
+  <p class="en">Department of Physics, Gedarif University, Sudan</p>
+  <p class="ar">قسم الفيزياء، جامعة القضارف، السودان</p>
+  <p class="en">Nuclear Physics · Electromagnetism · Relativity</p>
+  <p class="ar">الفيزياء النووية · الكهرومغناطيسية · النسبية</p>
+  <button id="lang" onclick="toggleLang()">العربية</button>
+</header>
+
+<main>
+
+<section>
+  <h2 class="en">About</h2><h2 class="ar">نبذة</h2>
+  <p class="en">Associate Professor of Physics and university lecturer with a doctorate in Nuclear Physics. Research interests include relativity, electromagnetism and quantum mechanics, with 11 papers in international refereed journals and a published book, Electromagnetism Laboratory (2020).</p>
+  <p class="ar">أستاذ مشارك في الفيزياء ومحاضر جامعي، حاصل على الدكتوراه في الفيزياء النووية. تشمل اهتماماته البحثية النسبية والكهرومغناطيسية وميكانيكا الكم، وله 11 بحثاً منشوراً في مجلات علمية دولية محكّمة وكتاب منشور في مختبر الكهرومغناطيسية (2020).</p>
+</section>
+
+<section>
+  <h2 class="en">Education</h2><h2 class="ar">المؤهلات العلمية</h2>
+  <ul class="en">
+    <li>PhD in Nuclear Physics, Sudan University of Science and Technology and Leiden University, the Netherlands</li>
+    <li>MSc in Physics, University of Khartoum</li>
+    <li>BSc in Physics and Mathematics</li>
+  </ul>
+  <ul class="ar">
+    <li>دكتوراه الفيزياء النووية، جامعة السودان للعلوم والتكنولوجيا وجامعة لايدن، هولندا</li>
+    <li>ماجستير العلوم في الفيزياء، جامعة الخرطوم</li>
+    <li>بكالوريوس الفيزياء والرياضيات</li>
+  </ul>
+</section>
+
+<section>
+  <h2 class="en">Academic Positions</h2><h2 class="ar">الوظائف الأكاديمية</h2>
+  <ul class="en">
+    <li>Associate Professor of Physics (since June 2023)</li>
+    <li>Assistant Professor of Physics (2015–2023)</li>
+    <li>Head of the Physics Department</li>
+    <li>Dean of Library Affairs</li>
+  </ul>
+  <ul class="ar">
+    <li>أستاذ الفيزياء المشارك (منذ يونيو 2023)</li>
+    <li>أستاذ الفيزياء المساعد (2015–2023)</li>
+    <li>رئيس قسم الفيزياء</li>
+    <li>عميد شؤون المكتبات</li>
+  </ul>
+</section>
+
+<section>
+  <h2 class="en">Research</h2><h2 class="ar">البحث العلمي</h2>
+  <ul class="en">
+    <li>Fields: relativity, electromagnetism, quantum mechanics</li>
+    <li>11 papers in international refereed journals</li>
+    <li>Book: Electromagnetism Laboratory (2020)</li>
+    <li>Supervised 6 master's theses</li>
+    <li>Best research award in non-ionizing radiation, University of Khartoum</li>
+  </ul>
+  <ul class="ar">
+    <li>المجالات: النسبية، الكهرومغناطيسية، ميكانيكا الكم</li>
+    <li>11 بحثاً في مجلات دولية محكّمة</li>
+    <li>كتاب: مختبر الكهرومغناطيسية (2020)</li>
+    <li>الإشراف على 6 رسائل ماجستير</li>
+    <li>جائزة أفضل بحث في الإشعاع غير المؤين، جامعة الخرطوم</li>
+  </ul>
+</section>
+
+<section>
+  <h2 class="en">Teaching Experience</h2><h2 class="ar">الخبرة التدريسية</h2>
+  <ul class="en">
+    <li>Faculty of Pharmacy, University of Health Sciences (physics and mathematics, 2019–2023)</li>
+    <li>Blue Nile University</li>
+    <li>Sudan Open University</li>
+    <li>National Defence College, Muscat, Oman</li>
+  </ul>
+  <ul class="ar">
+    <li>كلية الصيدلة، جامعة العلوم الصحية (الفيزياء والرياضيات، 2019–2023)</li>
+    <li>جامعة النيل الأزرق</li>
+    <li>جامعة السودان المفتوحة</li>
+    <li>كلية الدفاع الوطني، مسقط، سلطنة عُمان</li>
+  </ul>
+</section>
+
+<section>
+  <h2 class="en">Training and Certificates</h2><h2 class="ar">الدورات والشهادات</h2>
+  <ul class="en">
+    <li>Certificate of Participation, Expertise France (EQUIP, EU-funded): science workshops to design a TOT, Sept 2019 – Jan 2020</li>
+  </ul>
+  <ul class="ar">
+    <li>شهادة مشاركة من Expertise France (برنامج EQUIP الممول من الاتحاد الأوروبي): ورش علوم لتصميم برنامج تدريب مدربين، سبتمبر 2019 – يناير 2020</li>
+  </ul>
+</section>
+
+<section>
+  <h2 class="en">Contact</h2><h2 class="ar">التواصل</h2>
+  <p><a href="mailto:samimath45@gmail.com">samimath45@gmail.com</a></p>
+</section>
+
+</main>
+
+<footer>© 2026 Dr. Sami Abdalla Elbadawi</footer>
+
+<script>
+function toggleLang(){
+  var b=document.body;
+  b.classList.toggle("arabic");
+  var ar=b.classList.contains("arabic");
+  document.documentElement.lang=ar?"ar":"en";
+  document.documentElement.dir=ar?"rtl":"ltr";
+  document.getElementById("lang").textContent=ar?"English":"العربية";
+}
+</script>
+</body>
+</html>
 <!DOCTYPE html>
 <html lang="en">
 <head>
